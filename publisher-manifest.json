@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "992ae5a66067f20c2b7989d7",
+  "owner": "pgsufnfvt",
+  "repo": "page-e7c716647aafc96afb48e2eb",
+  "title": "龙猫云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e7c716647aafc96afb48e2eb",
+      "a": "龙猫云",
+      "b": "",
+      "entity": "龙猫云",
+      "brand": "龙猫云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "75211cb45109a4d04204087326c1c0465b8e8a8a1f6851cb4773a0c1ddd0fab5",
+      "content": {
+        "keyword1": "龙猫云",
+        "keyword2": "",
+        "primary_entity": "龙猫云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "龙猫云提供稳定安全的VPN服务，多种客户端下载，满足不同需求。安全加速，解锁流媒体。",
+          "AI_DESCRIPTION": "龙猫云提供稳定安全的VPN服务，多种客户端下载，满足不同需求。安全加速，解锁流媒体。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n<style>\n    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin:0; padding:0; background:#0a2540; color:#fff; line-height:1.7; }\n    main { max-width:1200px; margin:0 auto; }\n    header { background:linear-gradient(to right, #0a2540, #1e3a5f); padding:1rem 0; }\n    nav ul { display:flex; list-style:none; gap:2rem; }\n    nav a { color:#fff; text-decoration:none; }\n    nav a:hover { color:#00b8d4; }\n    .hero { padding:100px 0; text-align:center; background:linear-gradient(135deg, #0a2540, #1e3a5f); }\n    .hero h1 { font-size:3.5rem; margin-bottom:1rem; }\n    .hero p { font-size:1.5rem; margin-bottom:2rem; }\n    .cta { background:#00b8d4; color:#000; padding:1rem 2rem; border-radius:4px; text-decoration:none; font-weight:bold; }\n    section { padding:60px 0; display:flex; flex-direction:row; gap:40px; align-items:center; }\n    section:nth-child(even) { flex-direction:row-reverse; }\n    section h2 { font-size:2.5rem; margin-bottom:1rem; }\n    section p { font-size:1.1rem; margin-bottom:1.5rem; }\n    .faq { display:flex; flex-direction:column; gap:20px; }\n    details { background:#13294b; padding:1rem; border-radius:8px; }\n    summary { font-weight:bold; cursor:pointer; }\n</style>\n\n\n<main>\n    <header>\n        <nav class=\"container\">\n            <div>龙猫云</div>\n            <ul>\n                <li><a href=\"#intro\">品牌简介</a></li>\n                <li><a href=\"#howto\">操作说明</a></li>\n                <li><a href=\"#plans\">套餐选择</a></li>\n                <li><a href=\"#clients\">客户端选择</a></li>\n                <li><a href=\"#faq\">FAQ</a></li>\n            </ul>\n        </nav>\n    </header>\n    <section class=\"hero\">\n        <h1>龙猫云</h1>\n        <p>安全稳定的VPN网络加速服务</p>\n        <a href=\"#clients\" class=\"cta\">立即选择客户端下载</a>\n    </section>\n    <section id=\"intro\">\n        <div>\n            <h2>品牌简介</h2>\n            <p>龙猫云致力于为用户提供安全可靠的VPN加速解决方案。通过先进的网络技术，确保您的上网速度和隐私安全。</p>\n            <p>无论是在家中还是在外出差，龙猫云都能让您的网络连接畅通无阻。</p>\n        </div>\n        <div>\n            <h3>使用场景</h3>\n            <ul>\n                <li>日常上网冲浪</li>\n                <li>在线视频观看</li>\n                <li>远程办公</li>\n                <li>在线游戏</li>\n            </ul>\n        </div>\n    </section>\n    <section id=\"howto\">\n        <div>\n            <h2>操作说明</h2>\n            <ol>\n                <li>访问龙猫云官网，查看最新套餐信息。</li>\n                <li>选择适合您的套餐并完成订阅。</li>\n                <li>下载对应客户端，安装运行。</li>\n                <li>登录您的账号，选择节点进行连接。</li>\n                <li>享受高速稳定的网络加速服务。</li>\n            </ol>\n        </div>\n    </section>\n    <section id=\"plans\">\n        <div>\n            <h2>套餐选择</h2>\n            {{PLANS_HTML}}\n        </div>\n    </section>\n    <section id=\"clients\">\n        <div>\n            <h2>客户端选择</h2>\n            {{CLIENTS_HTML}}\n        </div>\n    </section>\n    <section id=\"faq\">\n        <div>\n            <h2>常见问题</h2>\n            <details>\n                <summary>什么是龙猫云？</summary>\n                <p>龙猫云是一款专业的VPN网络加速服务，提供安全稳定的上网体验。</p>\n            </details>\n            <details>\n                <summary>如何选择套餐？</summary>\n                <p>基础版适合个人使用，旗舰版支持多人在线，团队版适合企业团队。</p>\n            </details>\n            <details>\n                <summary>客户端如何使用？</summary>\n                <p>下载客户端后，安装并打开客户端，登录账号即可连接节点。</p>\n            </details>\n            <details>\n                <summary>支持哪些客户端？</summary>\n                <p>龙猫云支持Windows、macOS、Android和iOS等多种平台的客户端。</p>\n            </details>\n            <details>\n                <summary>如何获取官方下载？</summary>\n                <p>请访问龙猫云官网，选择客户端下载页面获取最新版本。</p>\n            </details>\n        </div>\n    </section>\n</main>\n\n",
+          "hash": "07b0cf3721062025c000ddf2a0274818ab2efd8f1f91911d8e6eccc3cfce812b",
+          "seo": {
+            "title": "龙猫云 - 安全VPN客户端下载 | 网络加速器官网",
+            "keywords": "龙猫云, VPN, 客户端下载, 加速器, 机场",
+            "description": "龙猫云提供稳定安全的VPN服务，多种客户端下载，满足不同需求。安全加速，解锁流媒体。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qwertyuiop130.cn",
+    "host": "a.qwertyuiop130.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "qwertyuiop130.cn",
+      "url": "https://qwertyuiop130.cn/",
+      "label": "STC",
+      "apex": "qwertyuiop130.cn",
+      "kind": null,
+      "identity": "geubjhv/page-fb7676b94797e5b3a5989d5d"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "4efffc60828ba4f9c22ca7f724ef990d52f966b51f289daa43e394e9cc408760",
+    "sitemap.xml": "c62d435c03510206b4a9deb0258b0263a9211b222e1c3906412f0f4b44b2eed9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0e9c93c457e9ddace80974b9f99ee26e164c4e76279924d24c95c37ae85f113e",
+    "robots.txt": "cd13e96564692d70f72fadcb759bc1afd51d92d0979aff2c4e994255129468d8",
+    "79a2a1d5cff3613471c3b02da17a3a0f.txt": "a213f143a10d6d6b3a0843e50b93f06379f4432bbba5533c58b73914152cc170"
+  },
+  "revision": "31d5f28aa4021ac6573aa212f4c317933f146f07df12b012c2e2d9c5624e6c27"
+}
